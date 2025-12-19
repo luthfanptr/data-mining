@@ -1,0 +1,6 @@
+pandas
+numpy
+snscrape
+Sastrawi
+scikit-learn
+matplotlib
